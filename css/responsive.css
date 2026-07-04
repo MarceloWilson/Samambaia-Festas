@@ -1,0 +1,35 @@
+/* Ajustes para Tablets */
+@media (max-width: 992px) {
+    h1 { font-size: 3rem; }
+    
+    .hero-grid, .about-grid, .calculators-wrapper {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+    
+    .hero-buttons { justify-content: center; }
+    
+    .mascot-hero { left: 0; right: 0; margin: 0 auto; bottom: -20px; }
+    .mascot-calc { position: relative; right: auto; margin: 2rem auto 0; display: block; }
+    
+    :root { --section-spacing: 80px; }
+}
+
+/* Ajustes para Celulares */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    
+    .nav-menu { display: none; } /* Ideal para um menu hamburguer futuro */
+    
+    .header-content { height: 70px; }
+    
+    .hero { padding: 140px 0 60px; }
+    
+    .image-placeholder { height: 300px; }
+    
+    .calc-card { padding: 2rem 1.5rem; }
+    
+    :root { --section-spacing: 60px; }
+}

@@ -1,0 +1,44 @@
+/* Classes Utilitárias de Hover e Interação */
+
+.hover-lift {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-md);
+}
+
+.subtle-shadow {
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.3s ease;
+}
+
+.subtle-shadow:hover {
+    box-shadow: var(--shadow-md);
+}
+
+/* Animação Contínua para o Mascote (Fallback para CSS caso GSAP falhe) */
+@keyframes floatAnimation {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.css-float {
+    animation: floatAnimation 4s ease-in-out infinite;
+}
+
+/* Posicionamento Base dos Mascotes */
+.mascot {
+    position: absolute;
+    z-index: 10;
+    pointer-events: none; /* Para não atrapalhar o clique em botões */
+    max-width: 220px;
+    height: auto;
+}
+
+.mascot-hero { bottom: -30px; left: -40px; }
+.mascot-pointing { position: relative; margin: 3rem auto 0; display: block; max-width: 180px; }
+.mascot-calc { bottom: -20px; right: 5%; max-width: 160px; }
+.mascot-footer { bottom: 0; right: 10%; max-width: 140px; }
