@@ -2,13 +2,8 @@ function InitCalculators() {
     const btnDisp = document.getElementById('btnCalcDisp');
     const btnBalloon = document.getElementById('btnCalcBalloon');
 
-    if (btnDisp) {
-        btnDisp.addEventListener('click', calculateDisposables);
-    }
-
-    if (btnBalloon) {
-        btnBalloon.addEventListener('click', calculateBalloons);
-    }
+    if (btnDisp) { btnDisp.addEventListener('click', calculateDisposables); }
+    if (btnBalloon) { btnBalloon.addEventListener('click', calculateBalloons); }
 }
 
 function calculateDisposables() {
@@ -21,15 +16,13 @@ function calculateDisposables() {
     }
 
     const guests = parseInt(guestsInput);
-    
-    // Cálculo Padrão + Margem de 10%
     const cups = Math.ceil((guests * 4) * 1.1); 
     const plates = Math.ceil((guests * 2) * 1.1);
     const napkins = Math.ceil((guests * 5) * 1.1);
     const cutlery = Math.ceil((guests * 2) * 1.1);
 
     resultDiv.innerHTML = `
-        <h4 style="margin-bottom: 0.5rem; color: var(--color-text-dark);">Você precisará de:</h4>
+        <h4 style="margin-bottom: 0.5rem; color: var(--color-brand-blue);">Você precisará de:</h4>
         <ul style="margin-bottom: 1.5rem; font-size: 0.95rem;">
             <li><strong>Copos:</strong> ~${cups} un</li>
             <li><strong>Pratos:</strong> ~${plates} un</li>
@@ -58,9 +51,9 @@ function calculateBalloons() {
     let estimate = type === 'simples' ? space * 3 : space * 8;
 
     resultDiv.innerHTML = `
-        <h4 style="margin-bottom: 0.5rem; color: var(--color-text-dark);">Estimativa:</h4>
+        <h4 style="margin-bottom: 0.5rem; color: var(--color-brand-blue);">Estimativa:</h4>
         <p style="margin-bottom: 1.5rem; font-size: 0.95rem;">
-            Aproximadamente <strong>${estimate} balões</strong> para um efeito visual adequado.
+            Aproximadamente <strong>${estimate} balões</strong>.
         </p>
         <a href="https://wa.me/5561900000000?text=Olá, gostaria de orçar uma decoração estilo ${type} para aproximadamente ${space} pessoas." 
            class="btn btn-primary w-100" target="_blank" style="padding: 0.8rem; font-size: 0.9rem;">

@@ -18,16 +18,17 @@ ul { list-style: none; }
 h1, h2, h3, h4 { 
     font-weight: 600; 
     letter-spacing: -0.02em; 
-    color: var(--color-text-headings); /* Títulos agora são Azul Escuro */
+    color: var(--color-text-headings); /* Azul Escuro */
 }
 
+/* Destaque em Vermelho Vivo */
 .highlight { color: var(--color-brand-red); } 
 
 .section-tag {
     display: inline-block;
     padding: 0.3rem 1rem;
-    background: rgba(245, 194, 26, 0.15); /* Fundo amarelo translúcido */
-    color: var(--color-brand-blue); /* Texto azul escuro */
+    background: rgba(245, 194, 26, 0.2); /* Fundo amarelo clarinho */
+    color: var(--color-brand-blue); /* Texto azul */
     border-radius: 50px;
     font-size: 0.875rem;
     font-weight: 600;
@@ -35,80 +36,105 @@ h1, h2, h3, h4 {
 }
 
 /* ESTRUTURA GLOBAL */
-.container {
-    max-width: 1140px;
-    margin: 0 auto;
-    padding: 0 2rem;
-}
+.container { max-width: 1140px; margin: 0 auto; padding: 0 2rem; }
 .section-white { background-color: var(--color-bg-white); padding: var(--section-spacing) 0; }
 .section-light { background-color: var(--color-bg-light); padding: var(--section-spacing) 0; }
 .text-center { text-align: center; }
 .relative { position: relative; }
 
+/* PLACEHOLDERS DE IMAGEM (Para você ver onde colocar suas fotos) */
+.image-placeholder {
+    width: 100%; height: 500px;
+    background: #e9ecef;
+    border: 3px dashed var(--color-primary-dark);
+    border-radius: var(--radius-lg);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--color-text-muted); text-align: center; font-size: 0.9rem;
+}
+.logo-img { height: 40px; width: auto; margin-right: 10px; display: none; /* Remova o display:none quando por a foto */ }
+.logo-img-footer { height: 60px; width: auto; margin-bottom: 1rem; display: none; /* Remova o display:none quando por a foto */ }
+
 /* BOTÕES */
 .btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    gap: 0.5rem; padding: 1rem 2rem;
-    border-radius: 50px; font-weight: 500; font-size: 1rem;
-    cursor: pointer; border: none; outline: none;
-    transition: var(--transition-smooth);
-}
-.btn-primary { 
-    background-color: var(--color-primary); 
-    /* Texto do botão Azul Escuro em vez de branco para leitura perfeita no fundo Amarelo */
-    color: var(--color-brand-blue); 
-    font-weight: 600; 
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; 
+    padding: 1rem 2rem; border-radius: 50px; font-weight: 600; font-size: 1rem;
+    cursor: pointer; border: none; outline: none; transition: var(--transition-smooth);
 }
 
+/* Botão Amarelo Padrão (Fundo Amarelo, Letra Azul) */
+.btn-primary { 
+    background-color: var(--color-primary); 
+    color: var(--color-brand-blue); 
+}
 .btn-primary:hover { 
-    background-color: var(--color-brand-blue); /* No hover, o botão fica Azul... */
-    color: var(--color-bg-white); /* ...e o texto fica branco */
+    background-color: var(--color-brand-blue); 
+    color: var(--color-bg-white); 
+}
+
+/* Botão Azul (Usado em fundos amarelos para dar contraste) */
+.btn-secondary {
+    background-color: var(--color-brand-blue);
+    color: var(--color-bg-white);
+}
+.btn-secondary:hover {
+    background-color: var(--color-brand-blue-dark);
+    transform: translateY(-3px);
 }
 .btn-sm { padding: 0.6rem 1.5rem; font-size: 0.9rem; }
 
 /* HEADER */
 .header {
     position: fixed; top: 0; width: 100%;
-    background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px);
     z-index: 1000; border-bottom: 1px solid rgba(0,0,0,0.02);
     transition: var(--transition-smooth);
 }
 .header-content { display: flex; justify-content: space-between; align-items: center; height: 80px; }
-.logo-text { font-size: 1.25rem; font-weight: 700; color: var(--color-text-dark); }
+.logo { display: flex; align-items: center; }
+.logo-text { font-size: 1.25rem; font-weight: 700; color: var(--color-brand-blue); }
 .nav-menu ul { display: flex; gap: 2.5rem; }
-.nav-menu a { font-size: 0.95rem; font-weight: 400; transition: var(--transition-smooth); }
-.nav-menu a:hover { color: var(--color-primary-dark); }
+.nav-menu a { font-size: 0.95rem; font-weight: 500; transition: var(--transition-smooth); color: var(--color-brand-blue); }
+.nav-menu a:hover { color: var(--color-brand-red); }
 
-/* HERO */
-.hero { padding: 180px 0 100px; }
+/* HERO (AMARELO PREDOMINANTE) */
+.hero { 
+    padding: 180px 0 100px; 
+    background-color: var(--color-primary); /* Fundo todo amarelo */
+}
 .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-.image-placeholder { width: 100%; height: 500px; background: var(--color-bg-light); border-radius: var(--radius-lg); }
+.hero-text p { color: var(--color-brand-blue-dark); font-size: 1.15rem; font-weight: 500; } /* Ajuste legibilidade */
 
 /* SEÇÕES (SOBRE, PRODUTOS) */
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
 .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-top: 4rem; }
+.product-card {
+    background: #fff; padding: 3rem 2rem;
+    border-radius: var(--radius-lg); text-align: center;
+    border: 1px solid rgba(0,0,0,0.02); transition: var(--transition-smooth);
+}
+.product-card:hover { border-color: var(--color-primary); }
 .product-card:hover .icon-large {
-    color: var(--color-brand-blue); /* Interação visual sutil no hover */
-    transform: scale(1.1);
+    color: var(--color-brand-blue); transform: scale(1.1);
 }
 .icon-large { 
     font-size: 2.5rem; 
-    color: var(--color-brand-red); /* Ícones vermelhos para chamar a atenção nos cards brancos */
-    display: block; 
-    margin-bottom: 1rem; 
-    transition: var(--transition-smooth);
+    color: var(--color-brand-red); /* Ícones vermelhos */
+    display: block; margin-bottom: 1rem; transition: var(--transition-smooth);
 }
 
 /* CALCULADORAS */
 .calculators-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 4rem; }
 .calc-card { background: #fff; padding: 3rem; border-radius: var(--radius-lg); border: 1px solid rgba(0,0,0,0.02); }
 .form-group { margin-bottom: 1.5rem; }
-.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.9rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.9rem; color: var(--color-brand-blue); }
+.form-group input, .form-group select {
+    width: 100%; padding: 1rem; border: 1px solid #eaeaea; border-radius: var(--radius-md);
+    font-family: inherit; outline: none; transition: var(--transition-smooth);
+}
 .form-group input:focus, .form-group select:focus { 
-    border-color: var(--color-brand-blue); /* Foco dos inputs em azul escuro */
+    border-color: var(--color-brand-blue);
     box-shadow: 0 0 0 3px rgba(11, 58, 143, 0.1);
 }
-.form-group input:focus { border-color: var(--color-primary-dark); }
 .calc-result { margin-top: 1.5rem; padding: 1.5rem; background: var(--color-bg-light); border-radius: var(--radius-md); }
 .hidden { display: none; }
 

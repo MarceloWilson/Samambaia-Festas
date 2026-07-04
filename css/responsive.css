@@ -21,7 +21,7 @@
     h1 { font-size: 2.5rem; }
     h2 { font-size: 2rem; }
     
-    .nav-menu { display: none; } /* Ideal para um menu hamburguer futuro */
+    .nav-menu { display: none; } 
     
     .header-content { height: 70px; }
     

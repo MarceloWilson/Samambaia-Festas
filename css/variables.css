@@ -1,0 +1,35 @@
+:root {
+    /* Cores Oficiais da Marca */
+    --color-brand-yellow: #F5C21A;
+    --color-brand-yellow-dark: #e0b013;
+    --color-brand-blue: #0B3A8F;
+    --color-brand-blue-dark: #082966;
+    --color-brand-red: #E32621;
+
+    /* Aplicação no Tema (Amarelo predominante) */
+    --color-primary: var(--color-brand-yellow);
+    --color-primary-dark: var(--color-brand-yellow-dark);
+    --color-secondary: var(--color-brand-blue);
+    
+    /* Backgrounds */
+    --color-bg-white: #ffffff;
+    --color-bg-light: #f9f9fa; /* Cinza super claro, estilo Apple */
+    
+    /* Tipografia e Textos */
+    --color-text-headings: var(--color-brand-blue); /* Títulos em Azul Escuro */
+    --color-text-dark: #2d2d32;   
+    --color-text-muted: #6e6e73;  
+    
+    /* Fonte */
+    --font-primary: 'Poppins', sans-serif;
+    
+    /* Sombras baseadas no azul para elegância */
+    --shadow-sm: 0 4px 12px rgba(11, 58, 143, 0.05);
+    --shadow-md: 0 12px 24px rgba(11, 58, 143, 0.1);
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    
+    /* Transições e Espaçamentos */
+    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --section-spacing: 120px;
+}

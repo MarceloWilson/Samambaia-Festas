@@ -6,27 +6,22 @@
     <title>Samambaia Festas & Doces | Premium</title>
     <meta name="description" content="A sua loja premium de artigos para festas, confeitaria, balões e embalagens.">
     
-    <!-- Open Graph / SEO -->
     <meta property="og:title" content="Samambaia Festas & Doces">
     <meta property="og:description" content="Tudo para sua festa com qualidade e sofisticação. Fale conosco pelo WhatsApp.">
     <meta property="og:type" content="website">
     
-    <!-- Fonts (Poppins) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Icons & Libraries -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
-    <!-- CSS Customizado (Ordem importa) -->
-    <link rel="stylesheet" href="./css/variables.css">
-<link rel="stylesheet" href="./css/style.css">
-<link rel="stylesheet" href="./css/animations.css">
-<link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
 
-    <!-- Schema.org Local Business -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -38,10 +33,10 @@
 </head>
 <body>
 
-    <!-- HEADER -->
     <header class="header" id="header">
         <div class="container header-content">
             <a href="#" class="logo">
+                <img src="assets/logos/logo.png" alt="Logo Samambaia" class="logo-img">
                 <span class="logo-text">Samambaia</span>
             </a>
             <nav class="nav-menu">
@@ -58,31 +53,33 @@
         </div>
     </header>
 
-    <!-- HERO SECTION -->
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-text" data-aos="fade-up">
                 <h1>Sua festa, <br><span class="highlight">nossa paixão.</span></h1>
                 <p>Artigos premium, confeitaria e balões. Tudo organizado e pensado para facilitar a criação de momentos inesquecíveis.</p>
                 <div class="hero-buttons">
-                    <a href="https://wa.me/5561900000000" class="btn btn-primary hover-lift" target="_blank">
+                    <a href="https://wa.me/5561900000000" class="btn btn-secondary hover-lift" target="_blank">
                         <i class="bi bi-whatsapp"></i> Pedir Orçamento
                     </a>
                 </div>
             </div>
             <div class="hero-image-wrapper">
-                <div class="image-placeholder subtle-shadow"></div>
-                <!-- Mascote -->
-                <img src="assets/mascot/mascot-welcome.png" alt="Mascote dando boas vindas" class="mascot mascot-hero gsap-float">
+                <div class="image-placeholder subtle-shadow">
+                    <span>Espaço para Imagem da Loja<br>(assets/images/loja-hero.jpg)</span>
+                </div>
+                
+                <img src="assets/mascot/Mascote_BoasVindas.png" alt="Mascote dando boas vindas" class="mascot mascot-hero gsap-float">
             </div>
         </div>
     </section>
 
-    <!-- SOBRE NÓS -->
     <section id="sobre" class="about section-light">
         <div class="container about-grid">
             <div class="about-image" data-aos="fade-right">
-                <div class="image-placeholder subtle-shadow"></div>
+                <div class="image-placeholder subtle-shadow">
+                    <span>Espaço para Imagem da Equipe ou Loja<br>(assets/images/sobre-loja.jpg)</span>
+                </div>
             </div>
             <div class="about-content" data-aos="fade-left">
                 <span class="section-tag">Desde 2015</span>
@@ -92,7 +89,6 @@
         </div>
     </section>
 
-    <!-- O QUE VOCÊ ENCONTRA -->
     <section id="produtos" class="products section-white">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
@@ -117,13 +113,13 @@
                     <h3>Velas Biscuit</h3>
                 </a>
             </div>
+            
             <div class="mascot-container center">
-                <img src="assets/mascot/mascot-pointing.png" alt="Mascote apontando" class="mascot mascot-pointing gsap-float">
+                <img src="assets/mascot/Mascote_Apontando.png" alt="Mascote apontando" class="mascot mascot-pointing gsap-float">
             </div>
         </div>
     </section>
 
-    <!-- CALCULADORAS -->
     <section id="planeje" class="calculator-section section-light relative">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
@@ -157,11 +153,10 @@
                     <div id="balloonsResult" class="calc-result hidden"></div>
                 </div>
             </div>
-            <img src="assets/mascot/mascot-calculator.png" alt="Mascote calculadora" class="mascot mascot-calc">
+            <img src="assets/mascot/Mascote_Calculadora.png" alt="Mascote calculadora" class="mascot mascot-calc">
         </div>
     </section>
 
-    <!-- GALERIA (Renderizada via JS) -->
     <section class="gallery-section section-white">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
@@ -171,11 +166,10 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-grid">
             <div class="footer-brand">
-                <h3>Samambaia</h3>
+                <img src="assets/logos/logo.png" alt="Logo Samambaia" class="logo-img-footer">
                 <p>Elegância e qualidade para o seu evento.</p>
             </div>
         </div>
@@ -185,12 +179,9 @@
         <img src="assets/mascot/mascot-goodbye.png" alt="Mascote dando tchau" class="mascot mascot-footer">
     </footer>
 
-    <!-- Libraries -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     
-    <!-- Scripts Separados -->
-    <script src="js/variables.js"></script> <!-- Opcional se precisar de config global -->
     <script src="js/calculators.js"></script>
     <script src="js/gallery.js"></script>
     <script src="js/animations.js"></script>
