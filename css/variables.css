@@ -1,35 +1,33 @@
 :root {
     /* Cores Oficiais da Marca */
     --color-brand-yellow: #F5C21A;
-    --color-brand-yellow-dark: #e0b013;
+    --color-brand-yellow-dark: #d9a810;
     --color-brand-blue: #0B3A8F;
-    --color-brand-blue-dark: #082966;
+    --color-brand-blue-dark: #062358;
     --color-brand-red: #E32621;
 
-    /* Aplicação no Tema (Amarelo predominante) */
+    /* Superfícies (Toque sutil de amarelo no fundo light) */
+    --color-bg-base: #ffffff;
+    --color-bg-light: #fffdf5; /* Creme muito suave e elegante */
+    --color-bg-card: #ffffff;
+    
+    /* Textos */
+    --color-text-main: #2d2d32;
+    --color-text-muted: #6e6e73;
+    --color-text-headings: var(--color-brand-blue);
+    
+    /* Sombras e Bordas (com reflexo amarelo/azul) */
+    --color-border: rgba(245, 194, 26, 0.3); /* Borda sutilmente amarelada */
+    --shadow-sm: 0 4px 15px rgba(245, 194, 26, 0.08);
+    --shadow-md: 0 12px 35px rgba(11, 58, 143, 0.08);
+
+    /* Cores de Ação (Amarelo predominante) */
     --color-primary: var(--color-brand-yellow);
-    --color-primary-dark: var(--color-brand-yellow-dark);
-    --color-secondary: var(--color-brand-blue);
     
-    /* Backgrounds */
-    --color-bg-white: #ffffff;
-    --color-bg-light: #f9f9fa; /* Cinza super claro, estilo Apple */
-    
-    /* Tipografia e Textos */
-    --color-text-headings: var(--color-brand-blue); /* Títulos em Azul Escuro */
-    --color-text-dark: #2d2d32;   
-    --color-text-muted: #6e6e73;  
-    
-    /* Fonte */
+    /* Configurações Globais */
     --font-primary: 'Poppins', sans-serif;
-    
-    /* Sombras baseadas no azul para elegância */
-    --shadow-sm: 0 4px 12px rgba(11, 58, 143, 0.05);
-    --shadow-md: 0 12px 24px rgba(11, 58, 143, 0.1);
     --radius-md: 12px;
-    --radius-lg: 20px;
-    
-    /* Transições e Espaçamentos */
-    --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-    --section-spacing: 120px;
+    --radius-lg: 24px; /* Bordas um pouco mais arredondadas (mais moderno) */
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    --section-spacing: 130px; /* Mais espaço de respiro visual */
 }

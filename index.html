@@ -7,7 +7,7 @@
     <meta name="description" content="A sua loja premium de artigos para festas, confeitaria, balões e embalagens.">
     
     <meta property="og:title" content="Samambaia Festas & Doces">
-    <meta property="og:description" content="Tudo para sua festa com qualidade e sofisticação. Fale conosco pelo WhatsApp.">
+    <meta property="og:description" content="Tudo para sua festa com qualidade e sofisticação.">
     <meta property="og:type" content="website">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,46 +21,50 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/responsive.css">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Store",
-      "name": "Samambaia Festas & Doces",
-      "description": "Loja premium de artigos para festas, descartáveis e balões."
-    }
-    </script>
 </head>
 <body>
 
+    <!-- HEADER PREMIUM (Linha Única com Glassmorphism) -->
     <header class="header" id="header">
         <div class="container header-content">
+            <!-- Esquerda: Logo -->
             <a href="#" class="logo">
-                <img src="assets/logos/logo.png" alt="Logo Samambaia" class="logo-img">
-                <span class="logo-text">Samambaia</span>
+                <img src="assets/logos/Logo_loja.jpeg" alt="Logo Samambaia" class="logo-img">
+                <!-- Mantive o texto oculto por padrão no CSS para a logo brilhar sozinha, mas está aqui por SEO -->
+                <span class="logo-text sr-only">Samambaia Festas</span>
             </a>
+            
+            <!-- Centro: Menu -->
             <nav class="nav-menu">
                 <ul>
                     <li><a href="#sobre">Sobre Nós</a></li>
                     <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#planeje">Calculadora</a></li>
+                    <li><a href="#planeje">Calculadoras</a></li>
                     <li><a href="#lojas">Lojas</a></li>
                 </ul>
             </nav>
-            <a href="https://wa.me/5561900000000" class="btn btn-primary btn-sm" target="_blank">
-                <i class="bi bi-whatsapp"></i> Contato
-            </a>
+
+            <!-- Direita: CTA -->
+            <div class="header-actions">
+                <a href="https://wa.me/5561992856780" class="btn btn-primary btn-sm" target="_blank">
+                    <i class="bi bi-whatsapp"></i> Fale Conosco
+                </a>
+            </div>
         </div>
     </header>
 
+    <!-- HERO -->
     <section class="hero">
         <div class="container hero-grid">
             <div class="hero-text" data-aos="fade-up">
                 <h1>Sua festa, <br><span class="highlight">nossa paixão.</span></h1>
                 <p>Artigos premium, confeitaria e balões. Tudo organizado e pensado para facilitar a criação de momentos inesquecíveis.</p>
                 <div class="hero-buttons">
-                    <a href="https://wa.me/5561900000000" class="btn btn-secondary hover-lift" target="_blank">
-                        <i class="bi bi-whatsapp"></i> Pedir Orçamento
+                    <a href="#produtos" class="btn btn-primary hover-lift">
+                        Conheça os Produtos
+                    </a>
+                    <a href="https://wa.me/5561992856780" class="btn btn-outline hover-lift" target="_blank">
+                        <i class="bi bi-whatsapp"></i> Orçamento
                     </a>
                 </div>
             </div>
@@ -68,17 +72,18 @@
                 <div class="image-placeholder subtle-shadow">
                     <span>Espaço para Imagem da Loja<br>(assets/images/loja-hero.jpg)</span>
                 </div>
-                
+                <!-- Mascote Proporcional -->
                 <img src="assets/mascot/Mascote_BoasVindas.png" alt="Mascote dando boas vindas" class="mascot mascot-hero gsap-float">
             </div>
         </div>
     </section>
 
+    <!-- SOBRE NÓS -->
     <section id="sobre" class="about section-light">
         <div class="container about-grid">
             <div class="about-image" data-aos="fade-right">
                 <div class="image-placeholder subtle-shadow">
-                    <span>Espaço para Imagem da Equipe ou Loja<br>(assets/images/sobre-loja.jpg)</span>
+                    <span>Espaço para Imagem da Equipe ou Loja</span>
                 </div>
             </div>
             <div class="about-content" data-aos="fade-left">
@@ -89,41 +94,43 @@
         </div>
     </section>
 
-    <section id="produtos" class="products section-white">
+    <!-- PRODUTOS -->
+    <section id="produtos" class="products section-base">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
                 <h2>O que você encontra</h2>
                 <p>Toque em uma categoria para falar direto com nossa equipe.</p>
             </div>
             <div class="grid-cards">
-                <a href="https://wa.me/5561900000000?text=Olá, busco por Balões" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="100">
+                <a href="https://wa.me/5561992856780?text=Olá, busco por Balões" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="100">
                     <i class="bi bi-balloon icon-large"></i>
                     <h3>Balões</h3>
                 </a>
-                <a href="https://wa.me/5561900000000?text=Olá, busco por Confeitaria" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://wa.me/5561992856780?text=Olá, busco por Confeitaria" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="200">
                     <i class="bi bi-cake2 icon-large"></i>
                     <h3>Confeitaria</h3>
                 </a>
-                <a href="https://wa.me/5561900000000?text=Olá, busco por Doces" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="300">
+                <a href="https://wa.me/5561992856780?text=Olá, busco por Doces" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="300">
                     <i class="bi bi-shop icon-large"></i>
                     <h3>Doces</h3>
                 </a>
-                <a href="https://wa.me/5561900000000?text=Olá, busco por Velas" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://wa.me/5561992856780?text=Olá, busco por Velas" class="product-card hover-lift" target="_blank" data-aos="fade-up" data-aos-delay="400">
                     <i class="bi bi-magic icon-large"></i>
                     <h3>Velas Biscuit</h3>
                 </a>
             </div>
-            
-            <div class="mascot-container center">
+            <div class="mascot-container center mt-spacing">
                 <img src="assets/mascot/Mascote_Apontando.png" alt="Mascote apontando" class="mascot mascot-pointing gsap-float">
             </div>
         </div>
     </section>
 
+    <!-- CALCULADORAS -->
     <section id="planeje" class="calculator-section section-light relative">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
                 <h2>Planeje sua Festa</h2>
+                <p>Estimativas baseadas no padrão ideal para eventos.</p>
             </div>
             <div class="calculators-wrapper">
                 <div class="calc-card" data-aos="fade-up" data-aos-delay="100">
@@ -132,7 +139,21 @@
                         <label>Quantidade de convidados:</label>
                         <input type="number" id="guestCount" placeholder="Ex: 50" min="1">
                     </div>
-                    <button class="btn btn-primary w-100" id="btnCalcDisp">Calcular</button>
+                    <div class="form-group">
+                        <label>Duração da festa:</label>
+                        <select id="partyDuration">
+                            <option value="curta">Curta (até 4 horas)</option>
+                            <option value="longa">Longa (mais de 4 horas)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Haverá bolo ou refeição?</label>
+                        <select id="hasFood">
+                            <option value="sim">Sim</option>
+                            <option value="nao">Não</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary w-100" id="btnCalcDisp">Sugerir Quantidades</button>
                     <div id="disposablesResult" class="calc-result hidden"></div>
                 </div>
 
@@ -140,50 +161,128 @@
                     <h3><i class="bi bi-balloon"></i> Balões</h3>
                     <div class="form-group">
                         <label>Tipo de Decoração:</label>
-                        <select id="partyType">
-                            <option value="simples">Arco Simples</option>
-                            <option value="completa">Decoração Completa</option>
+                        <select id="balloonDecoType">
+                            <option value="convidados">Apenas por Convidados (Geral)</option>
+                            <option value="arco_trad">Arco Tradicional</option>
+                            <option value="arco_org">Arco Orgânico</option>
+                            <option value="meio_arco_trad">Meio Arco Tradicional</option>
+                            <option value="meio_arco_org">Meio Arco Orgânico</option>
                         </select>
                     </div>
-                    <div class="form-group">
-                        <label>Espaço/Convidados:</label>
-                        <input type="number" id="balloonSpace" placeholder="Ex: 50" min="1">
+                    <div class="form-group" id="balloonSizeGroup">
+                        <label id="balloonSizeLabel">Número de Convidados:</label>
+                        <input type="number" id="balloonSizeInput" placeholder="Ex: 50" min="1" step="0.5">
+                        <small id="balloonSizeHelp" class="help-text">Insira a quantidade de convidados.</small>
                     </div>
-                    <button class="btn btn-primary w-100" id="btnCalcBalloon">Calcular</button>
+                    <button class="btn btn-primary w-100" id="btnCalcBalloon">Sugerir Quantidades</button>
                     <div id="balloonsResult" class="calc-result hidden"></div>
                 </div>
             </div>
+            <!-- Mascote Calculadora Proporcional -->
             <img src="assets/mascot/Mascote_Calculadora.png" alt="Mascote calculadora" class="mascot mascot-calc">
         </div>
     </section>
 
-    <section class="gallery-section section-white">
+    <!-- NOSSAS LOJAS -->
+    <section id="lojas" class="location-section section-base">
         <div class="container">
             <div class="section-header text-center" data-aos="fade-up">
-                <h2>Inspirações</h2>
+                <h2>Nossas Lojas</h2>
+                <p>Venha nos fazer uma visita na unidade mais próxima de você.</p>
             </div>
-            <div class="gallery-grid" id="mainGallery"></div>
+            
+            <div class="stores-wrapper">
+                <div class="store-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="store-photo-placeholder subtle-shadow">
+                        <span>Foto da Loja<br>Samambaia Norte</span>
+                    </div>
+                    <div class="store-info">
+                        <h3>Samambaia Norte</h3>
+                        <p><i class="bi bi-geo-alt-fill"></i> QS 408 Conj. C 408 lote loja 02</p>
+                        <div class="store-actions">
+                            <a href="https://wa.me/5561992856780" target="_blank" class="btn btn-primary btn-sm"><i class="bi bi-whatsapp"></i> (61) 99285-6780</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="store-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="store-photo-placeholder subtle-shadow">
+                        <span>Foto da Loja<br>Samambaia Sul</span>
+                    </div>
+                    <div class="store-info">
+                        <h3>Samambaia Sul</h3>
+                        <p><i class="bi bi-geo-alt-fill"></i> QS 106 lote 02</p>
+                        <div class="store-actions">
+                            <a href="https://wa.me/5561991078886" target="_blank" class="btn btn-primary btn-sm"><i class="bi bi-whatsapp"></i> (61) 99107-8886</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="store-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="store-photo-placeholder subtle-shadow">
+                        <span>Foto da Loja<br>Ceilândia Centro</span>
+                    </div>
+                    <div class="store-info">
+                        <h3>Ceilândia Centro</h3>
+                        <p><i class="bi bi-geo-alt-fill"></i> St. M Qnm 01 Conjunto C Lote 03</p>
+                        <div class="store-actions">
+                            <a href="https://wa.me/5561992870958" target="_blank" class="btn btn-primary btn-sm"><i class="bi bi-whatsapp"></i> (61) 99287-0958</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- FOOTER COMPLETO -->
     <footer class="footer">
         <div class="container footer-grid">
-            <div class="footer-brand">
-                <img src="assets/logos/logo.png" alt="Logo Samambaia" class="logo-img-footer">
-                <p>Elegância e qualidade para o seu evento.</p>
+            <div class="footer-col brand-col">
+                <img src="assets/logos/Logo_loja.jpeg" alt="Logo Samambaia" class="logo-img-footer">
+                <p>A loja mais completa para a sua festa. Atendimento premium e produtos selecionados para criar momentos inesquecíveis.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Nossas Lojas</h4>
+                <ul class="footer-links">
+                    <li><a href="#lojas">Samambaia Norte</a></li>
+                    <li><a href="#lojas">Samambaia Sul</a></li>
+                    <li><a href="#lojas">Ceilândia Centro</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contato Direto</h4>
+                <ul class="footer-contact">
+                    <li><i class="bi bi-envelope-paper-heart"></i> samambaiafestas@gmail.com</li>
+                    <li><i class="bi bi-whatsapp"></i> Norte: (61) 99285-6780</li>
+                    <li><i class="bi bi-whatsapp"></i> Sul: (61) 99107-8886</li>
+                    <li><i class="bi bi-whatsapp"></i> Ceilândia: (61) 99287-0958</li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Siga-nos</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/samambaia_festas" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://tiktok.com/@samambaia_festas" target="_blank" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+                    <a href="https://facebook.com/samambaia_festas" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.9rem;"><strong>@samambaia_festas</strong></p>
             </div>
         </div>
+        
         <div class="footer-bottom">
-            <p>&copy; 2026 Samambaia Festas & Doces. Design Premium.</p>
+            <p>&copy; 2026 Samambaia Festas & Doces. Todos os direitos reservados.</p>
         </div>
-        <img src="assets/mascot/mascot-goodbye.png" alt="Mascote dando tchau" class="mascot mascot-footer">
     </footer>
 
+    <!-- Libraries -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     
+    <!-- Scripts -->
     <script src="js/calculators.js"></script>
-    <script src="js/gallery.js"></script>
     <script src="js/animations.js"></script>
     <script src="js/main.js"></script>
 </body>

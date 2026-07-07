@@ -1,35 +1,56 @@
+/* Ajustes para Laptops e Tablets Grandes */
+@media (max-width: 1200px) {
+    .mascot-hero { max-width: 350px; left: -30px; }
+    .mascot-calc { max-width: 280px; }
+}
+
 /* Ajustes para Tablets */
 @media (max-width: 992px) {
-    h1 { font-size: 3rem; }
+    h1 { font-size: 3.2rem; }
+    h2 { font-size: 2.4rem; }
     
     .hero-grid, .about-grid, .calculators-wrapper {
         grid-template-columns: 1fr;
-        gap: 3rem;
-        text-align: center;
+        gap: 4rem; text-align: center;
     }
     
     .hero-buttons { justify-content: center; }
     
-    .mascot-hero { left: 0; right: 0; margin: 0 auto; bottom: -20px; }
-    .mascot-calc { position: relative; right: auto; margin: 2rem auto 0; display: block; }
+    .mascot-hero { position: relative; left: 0; right: 0; margin: 0 auto; bottom: -20px; display: block; }
+    .mascot-calc { position: relative; margin: 3rem auto 0; display: block; }
     
-    :root { --section-spacing: 80px; }
+    .header-btn { position: relative; margin-left: 2rem; }
+    
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+    
+    :root { --section-spacing: 90px; }
 }
 
 /* Ajustes para Celulares */
 @media (max-width: 768px) {
-    h1 { font-size: 2.5rem; }
+    h1 { font-size: 2.6rem; }
     h2 { font-size: 2rem; }
     
-    .nav-menu { display: none; } 
+    /* Header no Mobile */
+    .header-content { padding: 1rem; }
+    .logo-img { height: 45px; }
+    .nav-menu { display: none; } /* Ideal para implementar menu hamburguer no futuro */
+    .header-bottom { justify-content: center; margin-top: 0.5rem; }
+    .header-btn { margin-left: 0; }
     
-    .header-content { height: 70px; }
-    
-    .hero { padding: 140px 0 60px; }
-    
+    .hero { padding: 180px 0 60px; }
     .image-placeholder { height: 300px; }
-    
     .calc-card { padding: 2rem 1.5rem; }
     
-    :root { --section-spacing: 60px; }
+    /* Lojas no Mobile */
+    .store-card { flex-direction: column; gap: 2rem; text-align: center; padding: 2rem 1.5rem; }
+    .store-photo-placeholder { width: 100%; height: 220px; }
+    .store-info p { justify-content: center; }
+    
+    /* Footer no Mobile */
+    .footer-grid { grid-template-columns: 1fr; text-align: center; gap: 3rem; }
+    .footer-contact li { justify-content: center; }
+    .social-links { justify-content: center; }
+    
+    :root { --section-spacing: 70px; }
 }
